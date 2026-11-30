@@ -1,5 +1,74 @@
 [
   {
+    "id": "601004ff",
+    "url": "https://speakerdeck.com/aki_iinuma/the-art-of-saying-no-to-move-projects-forward",
+    "title": "プロジェクトを前に進める「No」の伝え方",
+    "site": "speakerdeck.com",
+    "author": "飯沼 亜紀",
+    "published": "2026-11-28",
+    "read": "2026-11-30",
+    "category": "career",
+    "kind": "slide",
+    "tags": [
+      "コミュニケーション",
+      "プロダクトマネジメント"
+    ],
+    "summary": "Backlog World 2026 の招待講演資料。No を、軸、信頼、伝え方の3要素で成立させ、プロジェクトを前に進める方法を説明する。",
+    "points": [
+      "Yes と言うことは既存計画への No でもある。No を言う権限がなくても、選択肢と影響を提示する責任がある",
+      "「バックログに入れておきます」は期待のズレを生み、不幸を先延ばしする。No が遅れるほど選択肢は減る",
+      "No を成立させる3要素は、ブレない軸、信頼、伝え方。軸はビジョン、ロードマップ、行動の3層"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
+    "id": "7a9e0c81",
+    "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+    "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+    "site": "zenn.dev",
+    "author": "watany",
+    "published": "2026-11-30",
+    "read": "2026-11-30",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "ai-slop",
+      "登壇"
+    ],
+    "summary": "AI が作ったスライドを読み上げるだけの初心者の登壇を、温かく見守るだけでよいのか。ミート・プロキシと哲学的ゾンビの概念で整理し、聞き手の時間への責任を論じる。",
+    "points": [
+      "AI 臭い発表への具体的な指摘は「初心者を暖かく見守ろう」と止められ、誰も言及しない状況がある",
+      "AI の出力を読み上げるだけの登壇を、意識と経験の不在として、ミート・プロキシや哲学的ゾンビになぞらえる",
+      "登壇者は聞き手の時間に責任があり、AI が自動生成するものより良い内容を用意する努力が要る"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
+    "id": "da5b98b0",
+    "url": "https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899",
+    "title": "AIエージェントのためのオントロジーとFDEの現在地",
+    "site": "speakerdeck.com",
+    "author": "呉 和仁",
+    "published": "2026-11-29",
+    "read": "2026-11-30",
+    "category": "ai",
+    "kind": "slide",
+    "tags": [
+      "オントロジー",
+      "fde"
+    ],
+    "summary": "日立IT ユーザー会（2026-11-19）での登壇資料。オントロジーを、カツオを題材に概念、関係、推論から説明し、FDE の価値を語る。",
+    "points": [
+      "オントロジーは、概念と関係を機械が解釈できる形で書いたもの。トリプルの集合で、実演は RDF と RDFS",
+      "「サバ科は魚類」「カツオはサバ科」から「カツオは魚類」を推論できる。書いていない知識を増やせる点がただのグラフと違う",
+      "LLM の登場で、ハルシネーションと自社固有情報への期待から、オントロジーが再び流行している"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
     "id": "ae7dc588",
     "url": "https://motion-reference.takayustudio.jp/index.html",
     "title": "モーションリファレンス | 動き・イージング辞典",
