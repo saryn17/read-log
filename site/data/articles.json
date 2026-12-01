@@ -1,5 +1,53 @@
 [
   {
+    "id": "37ab2118",
+    "url": "https://sizu.me/oan/posts/94t4w74a086c",
+    "title": "AI Slopは部屋着、寝グセ、寝起きの洗っていない顔",
+    "site": "sizu.me",
+    "author": "yoko",
+    "published": "2026-11-30",
+    "read": "2026-12-02",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "ai-slop",
+      "登壇",
+      "技術発信"
+    ],
+    "summary": "AI 推進派の筆者が、登壇スライドや技術記事に残った AI Slop を直すことを身だしなみにたとえ、聞き手への負担を論じる。",
+    "points": [
+      "AI Slop は聞き手の認知負荷になり、気づいて直さないのは無知より悪質だと考える",
+      "AI Slop を正すことは、まともな人間だと示すための身だしなみにあたる",
+      "登壇や技術記事に求めるのは客観的な正しさより、その人にとっての事実や感想"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
+    "id": "7219cf65",
+    "url": "https://qiita.com/kojimadev/items/06506d374f19493d7e72",
+    "title": "中途入社や部署異動で来た新メンバーを活躍しづらくするアンチパターン",
+    "site": "qiita.com",
+    "author": "kojimadev",
+    "published": "2023-12-03",
+    "read": "2026-12-02",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "マネジメント",
+      "新人教育",
+      "オンボーディング"
+    ],
+    "summary": "中途入社と部署異動の新メンバーが活躍しづらくなる8つのアンチパターンを、お手並み拝見や即戦力扱いなどの例と対策つきで挙げる。",
+    "points": [
+      "「お手並み拝見」や「自由にやって」は、新メンバーが組織に受け入れられていない感覚を持つ原因になる",
+      "ペアプロ・モブプロなしのソロ作業や会話の少なさは、チームの暗黙知を学ぶ機会を減らす",
+      "最初は易しいタスクを任せ、貢献をその都度フィードバックする対策を示す"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
     "id": "601004ff",
     "url": "https://speakerdeck.com/aki_iinuma/the-art-of-saying-no-to-move-projects-forward",
     "title": "プロジェクトを前に進める「No」の伝え方",
