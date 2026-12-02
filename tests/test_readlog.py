@@ -340,11 +340,14 @@ class StoreTests(unittest.TestCase):
                 return "<rss><item><title>A &amp; B</title><link>https://h.example/1</link></item></rss>"
             if "note.com" in url:
                 raise OSError("down")
+            if "zenn.dev" in url:
+                return json.dumps({"articles": [{"title": "Z", "path": "/u/articles/z1"}]})
             return json.dumps([{"title": "Q", "url": "https://qiita.com/u/items/1"}])
         with mock.patch.object(readlog, "http_get", side_effect=fake):
             code, out = run(["find", "タイトル"])
         res = json.loads(out)
         self.assertEqual(code, 0)
+        self.assertIn({"source": "zenn", "title": "Z", "url": "https://zenn.dev/u/articles/z1"}, res)
         self.assertIn({"source": "hatena", "title": "A & B", "url": "https://h.example/1"}, res)
         self.assertIn({"source": "qiita", "title": "Q", "url": "https://qiita.com/u/items/1"}, res)
         self.assertTrue(any(r["source"] == "note" and "OSError" in r["error"] for r in res))
@@ -372,6 +375,8 @@ class StoreTests(unittest.TestCase):
                 return ("<rss><item><title>新卒3年目のひよっこマネージャーでも効果的な 1 on 1 がしたい！ - blog</title>"
                         "<link>https://h.example/1</link></item>"
                         "<item><title>別の記事</title><link>https://h.example/2</link></item></rss>")
+            if "zenn.dev" in url:
+                return json.dumps({"articles": []})
             return "[]" if "qiita" in url else json.dumps({"data": {"notes": {"contents": []}}})
         with mock.patch.object(readlog, "http_get", side_effect=fake):
             res = readlog.find_candidates("新卒３年目のひよっこマネージャーでも効果的な1on1～")

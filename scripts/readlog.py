@@ -568,7 +568,7 @@ def find_candidates(query: str) -> list[dict]:
 
 
 def search_sources(query: str) -> list[dict]:
-    """Look a title up on the sites' own search: Hatena Bookmark (any site), note, Qiita."""
+    """Look a title up on the sites' own search: Hatena Bookmark (any site), note, Qiita, Zenn."""
     import html as htmllib
     q = urllib.parse.quote(query)
     found: list[dict] = []
@@ -589,7 +589,12 @@ def search_sources(query: str) -> list[dict]:
         for i in json.loads(http_get(f"https://qiita.com/api/v2/items?per_page=5&query={q}")):
             yield i["title"], i["url"]
 
-    for source, fn in (("hatena", hatena), ("note", note), ("qiita", qiita)):
+    def zenn():
+        data = json.loads(http_get(f"https://zenn.dev/api/search?q={q}&source=articles"))
+        for a in data["articles"]:
+            yield a["title"], "https://zenn.dev" + a["path"]
+
+    for source, fn in (("hatena", hatena), ("note", note), ("qiita", qiita), ("zenn", zenn)):
         try:
             found += [{"source": source, "title": t, "url": u} for t, u in list(fn())[:5]]
         except Exception as e:  # one source being down must not hide the others
