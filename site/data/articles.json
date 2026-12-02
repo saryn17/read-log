@@ -1,5 +1,29 @@
 [
   {
+    "id": "60ff4ecf",
+    "url": "https://zenn.dev/microsoft/articles/az-profile-switch",
+    "title": "azコマンドで別々のプロファイルを並行で使う（AIエージェント向け）",
+    "site": "zenn.dev",
+    "author": "Junpei Tsuchida",
+    "published": "2026-11-26",
+    "read": "2026-12-02",
+    "category": "cloud",
+    "kind": "article",
+    "tags": [
+      "azure-cli",
+      "aiエージェント",
+      "環境変数"
+    ],
+    "summary": "環境変数 AZURE_CONFIG_DIR でログイン情報の保存先を分け、Azure CLI のテナントとサブスクリプションをプロジェクトごとに独立させる方法を、各種 AI エージェントの設定例つきで説明する。",
+    "points": [
+      "az のログイン状態は OS ユーザー単位で共通なので、並列の AI エージェントが別テナントを操作しうる",
+      "AZURE_CONFIG_DIR を別フォルダに向けると、そのシェルやプロセスだけが独立した環境になる",
+      "Claude Code と Codex はリポジトリの設定ファイル、Copilot CLI は preToolUse フックで渡す"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
     "id": "37ab2118",
     "url": "https://sizu.me/oan/posts/94t4w74a086c",
     "title": "AI Slopは部屋着、寝グセ、寝起きの洗っていない顔",
