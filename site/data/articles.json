@@ -1,5 +1,79 @@
 [
   {
+    "id": "f4649cc7",
+    "url": "https://speakerdeck.com/civitaspo/the-architecture-and-design-philosophy-of-the-data-platform-for-ai-agents-at-layerx",
+    "title": "2026-11-26 LayerXにおけるAI Agentを支えるデータ基盤のアーキテクチャと設計思想 / The Architecture and Design Philosophy of the Data Platform For AI Agents at LayerX",
+    "site": "speakerdeck.com",
+    "author": "civitaspo",
+    "published": "2026-11-26",
+    "read": "2026-12-10",
+    "category": "database",
+    "kind": "slide",
+    "tags": [
+      "snowflake",
+      "データ基盤",
+      "aiエージェント",
+      "aws"
+    ],
+    "summary": "LayerXがSnowflakeを中心に、AI Agent向けのリアルタイム連携、タイムトラベル、非構造化データ集約、データ保護を整えたデータ基盤の構成と設計思想を説明するアーキテクチャカンファレンス 2026の登壇資料。",
+    "points": [
+      "データパイプラインをAWS・Snowflake・OSSだけで組み、制御可能性を高めて信頼境界を狭く保つ方針を取る",
+      "プロダクトDBの変更をDebeziumとAmazon MSKで取得し、Snowpipe Streaming V2でSnowflakeへ1分以内に書き込む",
+      "Snowflakeのタイムトラベルで過去時点のデータを再現し、新しいモデルやプロンプトをバックテストで評価する"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
+    "id": "e46c302a",
+    "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
+    "title": "PRレビューのダブルミートプロキシ問題",
+    "site": "zenn.dev",
+    "author": null,
+    "published": "2026-12-05",
+    "read": "2026-12-10",
+    "category": "ai",
+    "kind": "article",
+    "tags": [
+      "コードレビュー",
+      "コーディングエージェント",
+      "ミートプロキシ",
+      "検証"
+    ],
+    "summary": "PR作成者もレビュワーもAIの出力を転送するだけになる状態を「ダブルミートプロキシ」と呼び、人間をPRの往復から外してAIの検証ループと環境整備に役割を移す構成を説明する。",
+    "points": [
+      "SpaceXのLauren Tan氏が個人で月約3,000件のPRを出す例から、人間が全差分を読むレビューは量の面で成り立たないとする",
+      "エージェントが自分の成果物を検証し、失敗すれば直して成功するまで回すVerificationを閉ループの要に置き、pstackを紹介する",
+      "CLAUDE.mdへの追記の代わりにHookでの編集ブロック、カスタムlint、アーキテクチャテスト、高リスク変更の承認レーンで防ぐ例を表にする"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-10"
+  },
+  {
+    "id": "b271f489",
+    "url": "https://blog.takehata-engineer.com/entry/reviewing-engineer-resumes",
+    "title": "エンジニアの書類選考で職務経歴書をどう読むか",
+    "site": "blog.takehata-engineer.com",
+    "author": "タケハタ",
+    "published": "2026-12-08",
+    "read": "2026-12-10",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "採用",
+      "選考",
+      "職務経歴書"
+    ],
+    "summary": "ITエンジニア採用の書類選考で、職務経歴書に担当業務の中身が具体的に書かれていない応募をNGにする基準と、その理由を記述例とともに説明する。",
+    "points": [
+      "「仕様の決定に関わった経験」という採用要件を例に、PdMやデザイナーとの仕様検討を書いた経歴と書いていない経歴を比べる",
+      "内容が薄くなる理由として、実際の業務が狭い・理解が浅い、読み手への想像力不足、アピールする気がない、の3つを挙げる",
+      "有名企業の経歴でも具体的な内容がなければ「材料が少なく判断できない」としてNGにし、面接の労力をかけない"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-10"
+  },
+  {
     "id": "a6913d69",
     "url": "https://sizu.me/syakushinineko/posts/mrh17o7z82bd",
     "title": "カンファレンスに出てみたい気持ちも失せてきた",
