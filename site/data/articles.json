@@ -1,5 +1,101 @@
 [
   {
+    "id": "a9402edc",
+    "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote",
+    "title": "AIを使って人の仕事を奪った話と、私の生存戦略",
+    "site": "speakerdeck.com",
+    "author": "haruna tsujita",
+    "published": "2026-12-10",
+    "read": "2026-12-12",
+    "category": "ai",
+    "kind": "slide",
+    "tags": [
+      "rails",
+      "llm",
+      "プロンプトエンジニアリング"
+    ],
+    "summary": "RailsTokyo#7 の招待講演。英語ライティング添削サービスで添削業務をAIに移し、添削教師の仕事を代替した過程を、Railsでの実装と添削品質の改善を中心に振り返る。",
+    "points": [
+      "添削の質を上げるため、採点、添削、コメントを別々に投げる構成から、前の結果を次のジョブに渡すワークフローへ変更した",
+      "プロンプトを編集して結果をすぐ確認できる機能をサービス内に実装し、liquid gemで学習者のレベルなどの変数を埋め込んだ",
+      "トライアルリリースを広げながらAI添削へ段階的に切り替え、添削教師は契約終了とする方針をとった"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
+    "id": "79dc49dc",
+    "url": "https://zenn.dev/pdfractal/articles/c996862f085b5b",
+    "title": "なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
+    "site": "zenn.dev",
+    "author": null,
+    "published": "2026-12-11",
+    "read": "2026-12-12",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "能力形成",
+      "自己啓発",
+      "仕事術"
+    ],
+    "summary": "『金持ち父さん 貧乏父さん』と『イシューからはじめよ』を、能力形成と能力活用の混同、読書の機会費用の2観点から、読む価値が無いと論じる考察。",
+    "points": [
+      "ラットレースと犬の道を、脱出すべき状態と推奨行動と必要な能力の対応を示す比較表で、同じ論理構造として整理する",
+      "書かれた行動を実践するには判断能力が前提で、その能力を目的から逆算して形成することには構造的な限界があるとする",
+      "すぎやまこういちの「5分＋54年」を例に、短時間で成果を出すことと短期間で能力を獲得することは別だとする"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
+    "id": "a71e6565",
+    "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
+    "title": "駆け出しエンジニアがAI承認マシーンにならないために",
+    "site": "zenn.dev",
+    "author": "たかき",
+    "published": "2026-12-10",
+    "read": "2026-12-12",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "コーディングエージェント",
+      "キャリア",
+      "ジュニアエンジニア"
+    ],
+    "summary": "インターンの筆者が、AIに実装を任せきると経験値が蓄積されないと気づき、生産性より成長を優先して自分で考える機会を意図的に作る方法をまとめる。",
+    "points": [
+      "AIに実装を任せきったPRで、どんな実装をしたかという経験が自分に残っていないと気づき、AIの出力を承認するだけの人になる怖さを書く",
+      "伸ばす対象はアプリの基礎と設計、ドメイン知識、コードリーディングとし、構文の暗記とAIの最新情報の追従は後回しにする",
+      "機会の作り方は、AIに渡す前に自分で考える、実装理由を説明できるようにする、AIを教材にする、書籍や先輩から学ぶ、の4つ"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-12"
+  },
+  {
+    "id": "93f252c3",
+    "url": "https://zenn.dev/pdfractal/articles/4071656aa595eb",
+    "title": "なぜ、シゴデキは仕事が早いのか？",
+    "site": "zenn.dev",
+    "author": null,
+    "published": "2026-12-09",
+    "read": "2026-12-12",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "仕事術",
+      "能力形成",
+      "生成ai"
+    ],
+    "summary": "仕事が早い人は情報処理が速いのではなく、既存知識で結論を予想して確認だけを行い、処理する情報量を減らしているとして、生成AIがその差を広げる構造を説明する。",
+    "points": [
+      "AIに要約させる代わりに自分の予想をAIに検証させる方法で、要約を読む場合の約10分の1の時間で済むことがあるとする",
+      "予想できる能力は長期の積み上げの成果であり、すぎやまこういちの「5分＋54年」を例に、行動の模倣だけでは仕事は早くならないとする",
+      "AIは学習機会を失わせるのではなく、自ら仮説を立てて検証する人の試行回数を増やし、能力獲得の速度の格差も広げると論じる"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-12"
+  },
+  {
     "id": "f4649cc7",
     "url": "https://speakerdeck.com/civitaspo/the-architecture-and-design-philosophy-of-the-data-platform-for-ai-agents-at-layerx",
     "title": "2026-11-26 LayerXにおけるAI Agentを支えるデータ基盤のアーキテクチャと設計思想 / The Architecture and Design Philosophy of the Data Platform For AI Agents at LayerX",
@@ -22,7 +118,7 @@
       "Snowflakeのタイムトラベルで過去時点のデータを再現し、新しいモデルやプロンプトをバックテストで評価する"
     ],
     "lang": "ja",
-    "archived": null
+    "archived": "2026-12-12"
   },
   {
     "id": "e46c302a",
