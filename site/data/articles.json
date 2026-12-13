@@ -1,5 +1,54 @@
 [
   {
+    "id": "f86d995f",
+    "url": "https://qiita.com/rindo_610/items/f2c9460791d8e46dd501",
+    "title": "【re:Invent 2026】Even G2はどこまで通用したか？",
+    "site": "qiita.com",
+    "author": "rindo_610",
+    "published": "2026-12-13",
+    "read": "2026-12-13",
+    "category": "other",
+    "kind": "article",
+    "tags": [
+      "スマートグラス",
+      "even-g2",
+      "アドベントカレンダー"
+    ],
+    "summary": "re:Invent 2026にスマートグラスのEven G2を掛けて参加し、英語の聞き取りに使ってどこまで通用したか、よかった点と困った点をまとめた体験記。",
+    "points": [
+      "純正ライブ翻訳は直近4〜5行しか遡れないため、公式SDKで遡れる翻訳アプリを自作して使い分けた",
+      "ブース、店や空港、スピーカーのセッションはほぼ聞き取れたが、参加者の地声の質問は記録されず、早口と専門用語は訳が崩れた",
+      "困った点はBluetoothの切断、ヘッドホン音声をフレームの縁に当て続ける負担、耳の痛み、iPhoneの電池消費"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-13"
+  },
+  {
+    "id": "22d2a38f",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forBatch/batch_guidelines.html",
+    "title": "バッチ設計ガイドライン",
+    "site": "future-architect.github.io",
+    "author": null,
+    "published": null,
+    "read": "2026-12-13",
+    "category": "infra",
+    "kind": "article",
+    "tags": [
+      "バッチ処理",
+      "ワークフローエンジン",
+      "step-functions",
+      "aws"
+    ],
+    "summary": "フューチャー株式会社の有志が作成したバッチ処理の設計ガイドライン。ワークフローエンジンの要件とAWSでの製品選定、ジョブ間のパラメータ連携、ワークフローの命名とネスト設計などを扱う。",
+    "points": [
+      "ワークフローエンジンの要件を、起動制御、フロー制御、手動操作、可用性、コード管理などの分類で一覧にする",
+      "Step FunctionsとAirflow(MWAA)を比較し、原則Airflow、依存が単純でコスト要件が厳しければStep Functionsを推奨する",
+      "依存のないジョブはEventBridge SchedulerからECSを直接呼び、ワークフローのネストは最大3階層に抑える指針を示す"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-13"
+  },
+  {
     "id": "a9402edc",
     "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote",
     "title": "AIを使って人の仕事を奪った話と、私の生存戦略",
@@ -21,7 +70,7 @@
       "トライアルリリースを広げながらAI添削へ段階的に切り替え、添削教師は契約終了とする方針をとった"
     ],
     "lang": "ja",
-    "archived": null
+    "archived": "2026-12-13"
   },
   {
     "id": "79dc49dc",
