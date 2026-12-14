@@ -1,5 +1,54 @@
 [
   {
+    "id": "97989901",
+    "url": "https://zenn.dev/microsoft/articles/sreagent-a2a",
+    "title": "Azure SRE Agent 同士を A2A でおしゃべりさせる",
+    "site": "zenn.dev",
+    "author": null,
+    "published": "2026-12-03",
+    "read": "2026-12-14",
+    "category": "ai",
+    "kind": "article",
+    "tags": [
+      "azure",
+      "aiエージェント",
+      "a2a",
+      "azure-sre-agent"
+    ],
+    "summary": "基盤チームとアプリチームに別々の Azure SRE Agent を置き、Agent to Agent (A2A) のプレビュー機能で調査を引き継がせる構成と設定手順を扱う。",
+    "points": [
+      "権限を1つのエージェントに集中させず、最小特権の原則でチームごとに配置する",
+      "題材は Spoke VNet の App Service から contoso.com 宛の通信が Azure Firewall で失敗する例",
+      "基盤側は Incoming Connections に呼び出し元の managed identity を Caller object ID として登録する"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
+    "id": "46838f58",
+    "url": "https://zenn.dev/microsoft/articles/azure-sql-updates-ignite-2026",
+    "title": "Microsoft Ignite 2026 で感じたデータベースの現在地",
+    "site": "zenn.dev",
+    "author": null,
+    "published": "2026-12-13",
+    "read": "2026-12-14",
+    "category": "database",
+    "kind": "article",
+    "tags": [
+      "azure",
+      "postgresql",
+      "microsoft-ignite"
+    ],
+    "summary": "Microsoft Ignite 2026 のデータベース発表から、Cosmos DB、Azure HorizonDB、Azure SQL Database、Fabric Database Hub の更新を5つの観点で整理した記事。",
+    "points": [
+      "Cosmos DB の Integrated Embeddings は Preview、Semantic Reranker は GA",
+      "Azure HorizonDB が GA。AI Functions と AI Pipelines を備えた PostgreSQL 互換サービス",
+      "Hyperscale のデータベース間クエリは、同じ Elastic Pool 内に限る Limited Preview"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-14"
+  },
+  {
     "id": "cb1aaa35",
     "url": "https://ymrl-dev.hateblo.jp/entry/2026/02/21/070756",
     "title": "突然意識が飛んでもいいUIにする",
