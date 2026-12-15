@@ -1,5 +1,29 @@
 [
   {
+    "id": "defb41c3",
+    "url": "https://zenn.dev/oimo555/articles/nat-gateway-second-proposal",
+    "title": "入社したばかりなのに、見送られたNAT Gatewayを再提案した話",
+    "site": "zenn.dev",
+    "author": null,
+    "published": "2026-11-30",
+    "read": "2026-12-15",
+    "category": "cloud",
+    "kind": "article",
+    "tags": [
+      "aws",
+      "nat-gateway",
+      "ecs"
+    ],
+    "summary": "ECS の常駐ワーカーの送信元IP固定で、EIP の付け直し構成の穴を指摘して NAT Gateway を再提案し、2回目で通した経緯と導入後の請求額を扱う。",
+    "points": [
+      "EIP を Lambda で付け直す案は、入れ替わり中に固定IPで通信できず、失敗の検知もしにくい",
+      "1回目は月12ドルの削減を理由にして反対された。2回目はデータ量を請求書から月1.6GBと試算した",
+      "導入後の実績は、NAT Gateway が1台あたり月46ドル、通過データは2台合計で月2.3GB"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
     "id": "97989901",
     "url": "https://zenn.dev/microsoft/articles/sreagent-a2a",
     "title": "Azure SRE Agent 同士を A2A でおしゃべりさせる",
