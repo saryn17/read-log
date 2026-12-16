@@ -1,5 +1,29 @@
 [
   {
+    "id": "c7ae78fa",
+    "url": "https://qiita.com/stella44/items/e477bcd2042477273b66",
+    "title": "確信した。「日本人はAIに対する考え方を間違えている」",
+    "site": "qiita.com",
+    "author": "stella44",
+    "published": "2026-12-14",
+    "read": "2026-12-16",
+    "category": "ai",
+    "kind": "article",
+    "tags": [
+      "労働生産性",
+      "事業戦略",
+      "アドベントカレンダー"
+    ],
+    "summary": "労働生産性の式を使い、AIの力を分母の労働投入量ではなく分子の付加価値額に足す考え方を、提案資料の4パターンとあわせて論じた考察記事。",
+    "points": [
+      "日本の年間総実労働時間は1,598時間で、OECD平均の1,736時間より短い",
+      "労働生産性が低い原因は労働投入量ではなく、付加価値額が低いことにあるという主張",
+      "提案する側は「いくら安くなるか」より先に「何の価値を提供できるか」を語る"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
     "id": "defb41c3",
     "url": "https://zenn.dev/oimo555/articles/nat-gateway-second-proposal",
     "title": "入社したばかりなのに、見送られたNAT Gatewayを再提案した話",
@@ -21,7 +45,7 @@
       "導入後の実績は、NAT Gateway が1台あたり月46ドル、通過データは2台合計で月2.3GB"
     ],
     "lang": "ja",
-    "archived": null
+    "archived": "2026-12-16"
   },
   {
     "id": "97989901",
@@ -46,7 +70,7 @@
       "基盤側は Incoming Connections に呼び出し元の managed identity を Caller object ID として登録する"
     ],
     "lang": "ja",
-    "archived": null
+    "archived": "2026-12-16"
   },
   {
     "id": "46838f58",
@@ -93,7 +117,7 @@
       "UIがユーザーに暗黙のステートフルを求める状態を、Web APIのステートレス設計になぞらえて説明する"
     ],
     "lang": "ja",
-    "archived": null
+    "archived": "2026-12-16"
   },
   {
     "id": "80df83a3",
