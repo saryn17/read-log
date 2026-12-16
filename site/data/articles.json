@@ -1,5 +1,29 @@
 [
   {
+    "id": "a2c5f0e5",
+    "url": "https://speakerdeck.com/toricls/for-whom-that-platform-runs",
+    "title": "独りよがりのプラットフォーム / For Whom that Platform Runs",
+    "site": "speakerdeck.com",
+    "author": "Tori Hara",
+    "published": "2020-09-09",
+    "read": "2026-12-16",
+    "category": "infra",
+    "kind": "slide",
+    "tags": [
+      "プラットフォーム",
+      "プロダクトマネジメント",
+      "working-backwards"
+    ],
+    "summary": "社内の共通基盤が使われない原因を、課題設定とステークホルダの観点で整理した CloudNative Days Tokyo 2020 の登壇資料。",
+    "points": [
+      "うまくいかない共通基盤の条件として、大きく曖昧な課題設定と、ユーザーヒアリングの省略を挙げる",
+      "良い課題設定の例は、インフラ費用を30%削減、デプロイ回数を1回/3か月から1回/1か月、など",
+      "AWS の Working Backwards と PR/FAQ を、基盤づくりの進め方として紹介する"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-16"
+  },
+  {
     "id": "c7ae78fa",
     "url": "https://qiita.com/stella44/items/e477bcd2042477273b66",
     "title": "確信した。「日本人はAIに対する考え方を間違えている」",
@@ -21,7 +45,7 @@
       "提案する側は「いくら安くなるか」より先に「何の価値を提供できるか」を語る"
     ],
     "lang": "ja",
-    "archived": null
+    "archived": "2026-12-16"
   },
   {
     "id": "defb41c3",
