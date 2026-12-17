@@ -1,5 +1,77 @@
 [
   {
+    "id": "0f9d69f3",
+    "url": "https://levtech.jp/media/detail_994",
+    "title": "ミノ駆動氏が提唱する「目的駆動設計」。AIに「SOLID原則で」と指示してもコードは良くならない理由",
+    "site": "levtech.jp",
+    "author": null,
+    "published": "2026-12-16",
+    "read": "2026-12-17",
+    "category": "architecture",
+    "kind": "article",
+    "tags": [
+      "目的駆動設計",
+      "コーディングエージェント",
+      "ハーネス"
+    ],
+    "summary": "ミノ駆動氏へのインタビュー。AIに設計方針を伝えるときは用語ではなく目的と理由を伝えること、目的と手段を1対1にする目的駆動設計を扱う。",
+    "points": [
+      "人間にとって良い設計はAIにとっても良い設計で、基準は変わっていない",
+      "「SOLID原則で」のような用語だけの指示は、AIが誤った解釈でコードを書く原因になる",
+      "目的駆動設計は、目的、要件、クラス仕様、クラスの実装の4段で捉え、目的と手段を1対1にする"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-17"
+  },
+  {
+    "id": "da77a279",
+    "url": "https://www.cannorin.net/blog/2026-12-16-lean",
+    "title": "今すぐ Lean を使うのをやめてください",
+    "site": "cannorin.net",
+    "author": null,
+    "published": "2026-12-15",
+    "read": "2026-12-17",
+    "category": "language",
+    "kind": "article",
+    "tags": [
+      "lean",
+      "形式検証",
+      "llm"
+    ],
+    "summary": "LLM に Lean を書かせる前に、論理式で書かれた定義や定理を人間が読み書きできるかを、ε-δ 論法や量化子の順序の例で問う記事。",
+    "points": [
+      "ε-δ 論法の極限の定義を Lean で読み書きできるかを問う",
+      "一様収束と各点収束で、量化子の順序が変わると m の存在の強さが変わる例を示す",
+      "LLM が出した定理の量化子の並びが意味のある結果かを、人間が判断できるかを問う"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-17"
+  },
+  {
+    "id": "3d8ccc94",
+    "url": "https://zenn.dev/counterworks/articles/boundboundbound",
+    "title": "私がほんとに少しだけうっすらと大切にしている「バウンド」という考え方",
+    "site": "zenn.dev",
+    "author": null,
+    "published": "2026-12-16",
+    "read": "2026-12-17",
+    "category": "ai",
+    "kind": "article",
+    "tags": [
+      "生成ai",
+      "コミュニケーション",
+      "プログラミング教育"
+    ],
+    "summary": "プログラミング教室で子供がAIを使いこなせるかを分けたものと、AIが書いた文章の平坦さを、演劇の「迷いの動き」を指す「バウンド」で説明した考察。",
+    "points": [
+      "AIを使いこなせるかを分けたのは、地頭より「何を作りたいか」という意志だった",
+      "AIが書いた文章は、書き手が迷った点や確かめた点が見えず、重み付けが平坦になる",
+      "迷った点をそのまま人やAIに伝える、という進め方を提案している"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
     "id": "a2c5f0e5",
     "url": "https://speakerdeck.com/toricls/for-whom-that-platform-runs",
     "title": "独りよがりのプラットフォーム / For Whom that Platform Runs",
