@@ -1,5 +1,263 @@
 [
   {
+    "id": "5f6d1326",
+    "url": "https://zenn.dev/takaidohigasi/articles/a43d8a6c39b68a",
+    "title": "TiDBバージョンアップの取組み",
+    "site": "zenn.dev",
+    "author": null,
+    "published": "2026-12-17",
+    "read": "2026-12-20",
+    "category": "database",
+    "kind": "article",
+    "tags": [
+      "設計",
+      "検証",
+      "アドベントカレンダー"
+    ],
+    "summary": "メルカリのDBREチームによるTiDBのバージョンアップの進め方。本番はIn-Place Upgradeで更新し、検証用クラスタとfallbackクラスタをchangefeedで用意する構成を扱う。",
+    "points": [
+      "バージョンアップに求める条件は、ダウンタイム1秒以下、短時間での切り戻し、CDC設定を変えないこと",
+      "検証用クラスタに本番トラフィックをリプレイし、新旧バージョンの性能とクエリ互換性を比較する",
+      "切り戻しは、本番を読み取り専用にし、checkpoint-tsで同期完了を確認してfallbackクラスタを昇格させる"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
+    "id": "4c2dd5ad",
+    "url": "https://qiita.com/kurazu/items/f482e7076530e4206d44",
+    "title": "ハッカソンで見る技術の無駄遣い",
+    "site": "qiita.com",
+    "author": "kurazu",
+    "published": "2026-12-17",
+    "read": "2026-12-20",
+    "category": "other",
+    "kind": "article",
+    "tags": [
+      "kubernetes",
+      "ネットワーク",
+      "アドベントカレンダー"
+    ],
+    "summary": "学生ハッカソンのアドベントカレンダー記事。Kubernetesの自動復活を使うゲームと、BLEのブロードキャストで文字を送るアプリの2作品を、技術の無駄遣いとして紹介する。",
+    "points": [
+      "Podに紐づくGopherをWebXRのハンドトラッキングで潰すと、実際にコンテナが死に、Kubernetesが復活させる",
+      "コトハコビは、BLEのserviceUUIDs（16バイト）に1パケット1文字を載せ、ペアリングなしで通信する",
+      "どちらもハックツハッカソンで制作した作品"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-20"
+  },
+  {
+    "id": "c47e7fa4",
+    "url": "https://xerial.org/slides/2026-12-17-ddia2-in-30min",
+    "title": "30分でわかるデータ指向アプリケーションデザイン 第2版",
+    "site": "xerial.org",
+    "author": "Taro L. Saito",
+    "published": "2026-12-17",
+    "read": "2026-12-20",
+    "category": "database",
+    "kind": "slide",
+    "tags": [
+      "設計",
+      "入門",
+      "書評"
+    ],
+    "summary": "『データ指向アプリケーションデザイン 第2版』の訳者が、約600ページの要点を30分にまとめたスライド。第2版の変更点と、障害、レプリケーション、合意、分離レベルを扱う。",
+    "points": [
+      "第2版はクラウドネイティブ前提で全面改稿し、同期エンジンやワークフローエンジンを追加、MapReduceを削除",
+      "翻訳は約300語の辞書と文体のスキル化で管理し、最終確認は人間が行った",
+      "分離レベルは実装依存。スナップショット分離ではライトスキューを防げず、シリアライザブルが要る"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-20"
+  },
+  {
+    "id": "9272e369",
+    "url": "https://engineers.ntt.com/entry/202612-chisaka/entry",
+    "title": "ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった",
+    "site": "engineers.ntt.com",
+    "author": "千坂",
+    "published": "2026-12-16",
+    "read": "2026-12-20",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "コミュニケーション",
+      "プロジェクトマネジメント"
+    ],
+    "summary": "スクラムの振り返りでファシリテーターを8か月務めた3年目のエンジニアが、「自分が進めなきゃ」を手放し、会議のゴールを次のアクションを決めることに置いた実践。",
+    "points": [
+      "ファシリテーションは効果的な会議への働きかけで、やり方は問われない。ゴールは次のアクションを決めること",
+      "まず参加者に意見を出してもらい、出た意見は肯定的に受け止めて記録する",
+      "抽象的な意見には、具体的に何が足りなかったか、なぜ不足したかを質問して具体化する"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-20"
+  },
+  {
+    "id": "35fff9e6",
+    "url": "https://shuymn.me/posts/2026-12-17-rethinking-software-factory",
+    "title": "Software Factoryも形式検証も必要ありません",
+    "site": "shuymn.me",
+    "author": "Shu YAMANI",
+    "published": "2026-12-17",
+    "read": "2026-12-20",
+    "category": "ai",
+    "kind": "article",
+    "tags": [
+      "コーディングエージェント",
+      "ai-slop",
+      "検証"
+    ],
+    "summary": "Software Factoryや形式検証の流行への違和感を、Programming as Theory Building、Accidental/Essential Complexity、Desirable Difficultiesを手がかりに整理する。",
+    "points": [
+      "作り手の意志がない機能は「死んだ機能」で、コードベースの複雑さを増やす害になる",
+      "なくしていい摩擦（環境構築や定型実装）と、なくしてはいけない摩擦（何を作らないかを決める等）がある",
+      "コード生成コストが下がった今は、垂直に作って違えば捨てる前提にし、水平への投資は納得後にする"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-20"
+  },
+  {
+    "id": "00865669",
+    "url": "https://note.com/yusuke_motoyama/n/nd941f6e4da7f",
+    "title": "無駄なラリーをマジで滅するための記事",
+    "site": "note.com",
+    "author": "もとやま",
+    "published": "2026-12-18",
+    "read": "2026-12-20",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "コミュニケーション",
+      "仕事術"
+    ],
+    "summary": "仕事ができる人とできない人でやりとりの往復数が約10倍違うという実感から、無駄なラリーが生まれる具体例として、成果物の確認漏れと日程調整を挙げる。",
+    "points": [
+      "修正前のファイルを送るなど、送信前に10秒で見つかるミスが、検品の手間を依頼側に移す",
+      "共有リンクの閲覧権限の付け忘れも、相手に権限リクエストを押させる往復を生む",
+      "日程調整は、依頼する側が候補を出すのが筋。制約が多い側が先に空き枠を開示すると往復が減る"
+    ],
+    "lang": "ja",
+    "archived": null
+  },
+  {
+    "id": "2560c2f3",
+    "url": "https://speakerdeck.com/nrryuya/kiyatutiatuhusu-du-kasu-i-number-toha",
+    "title": "キャッチアップ速度が速い #とは",
+    "site": "speakerdeck.com",
+    "author": "Ryuya Nakamura",
+    "published": "2023-10-22",
+    "read": "2026-12-20",
+    "category": "career",
+    "kind": "slide",
+    "tags": [
+      "能力形成",
+      "仕事術"
+    ],
+    "summary": "LayerX全社朝会の資料。キャッチアップが速い人との差を能力ではなく学び方の幅とみなし、反省型、指導型、観察型、学問型の四象限で整理する。",
+    "points": [
+      "学び方を、自分の経験、他人の経験、他人の考え、自分で考えるの4象限に分ける",
+      "キャッチアップは小さな学びの集合で、1つのやり方にこだわるとそれ以外の効率が落ちる",
+      "遅い人は、得意な学び方で学べることが頭打ちになっている。速い人は止まらない"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-20"
+  },
+  {
+    "id": "1c6de2c2",
+    "url": "https://konifar-zatsu.hatenadiary.jp/entry/2026/05/12/205034",
+    "title": "自分が一番考えてるという自信を持つ",
+    "site": "konifar-zatsu.hatenadiary.jp",
+    "author": null,
+    "published": "2026-05-12",
+    "read": "2026-12-20",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "仕事術",
+      "コミュニケーション"
+    ],
+    "summary": "オーナーシップを持って進めるなら、その領域を組織内で一番考えているという自信を持つべきだとする考察。理由は説明責任を果たすために必要だから。",
+    "points": [
+      "「一番詳しい」ではなく「一番考えてる」という、過程への自信でよい",
+      "「なんでこの方針にしたか」と聞かれたとき、自分が過去に考えた道として説明できる状態を目指す",
+      "他人がオーナーシップを持つ領域では、相手が自分より考えている前提で敬意を持って接する"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-20"
+  },
+  {
+    "id": "f6cac669",
+    "url": "https://speakerdeck.com/nrryuya/ba-zhuo-sareruniha",
+    "title": "抜擢されるには",
+    "site": "speakerdeck.com",
+    "author": "Ryuya Nakamura",
+    "published": "2024-01-08",
+    "read": "2026-12-20",
+    "category": "career",
+    "kind": "slide",
+    "tags": [
+      "キャリア",
+      "能力形成"
+    ],
+    "summary": "LayerXの全社週次定例の資料。急に役割や責任が広がる抜擢を受ける人物の条件を、キャッチアップ能力、メンタルの準備、尖った武器、タイミングの4つで整理する。",
+    "points": [
+      "抜擢とは通常より急に役割・責任が拡大すること。働きながら並行して学ぶ能力が重要",
+      "現状の役割でキャパオーバーだと抜擢は難しい。結果責任や周囲から見られる立場への心構えが要る",
+      "「その人を選ぶ理由」になる尖った武器が必要。筆者の場合はブロックチェーンへの詳しさだった"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-20"
+  },
+  {
+    "id": "a05d0985",
+    "url": "https://konifar-zatsu.hatenadiary.jp/entry/2026/09/23/125614",
+    "title": "前から言ってたじゃんと思った時の対処法",
+    "site": "konifar-zatsu.hatenadiary.jp",
+    "author": null,
+    "published": "2026-09-23",
+    "read": "2026-12-20",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "コミュニケーション",
+      "仕事術"
+    ],
+    "summary": "問題が顕在化してから物事が動き出したときに憤る場面の対処法。提案が浅い、伝え方が悪い、信用がないという3つの理由と見直し方を挙げる。",
+    "points": [
+      "提案が浅いと、実施時期や影響、説明責任の検討が相手に押し付けられてスルーされる",
+      "課題、目指す状態、ギャップ、選択肢の順で伝え、まず課題認識を揃えるところまでを目標にする",
+      "自分の会議の録画を見て、他責な言い方や自己顕示が漏れていないかを客観視する"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-20"
+  },
+  {
+    "id": "422958dc",
+    "url": "https://iret.media/214814",
+    "title": "価値のないエンジニアにならないために【26新卒AI研修 登壇資料】",
+    "site": "iret.media",
+    "author": "みちのすけ",
+    "published": "2026-12-18",
+    "read": "2026-12-20",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "キャリア",
+      "生成ai",
+      "能力形成"
+    ],
+    "summary": "26卒向け生成AI研修の登壇内容とQ&A。エンジニアの価値を知識、思考力、コミュニケーション能力に分け、AIに代替されにくい力の鍛え方を述べる。",
+    "points": [
+      "知識の約70%、思考力の約20%、コミュニケーション能力の約5%は既にAIで代替できるという筆者の感覚値",
+      "AIには知識だけ教わり、使い方は自分で考える。AI生成文をそのまま客先に送らない",
+      "CSSで文字を赤くする依頼を、AIに丸投げする場合と、用語を調べて考える場合で比べる"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-20"
+  },
+  {
     "id": "0f9d69f3",
     "url": "https://levtech.jp/media/detail_994",
     "title": "ミノ駆動氏が提唱する「目的駆動設計」。AIに「SOLID原則で」と指示してもコードは良くならない理由",
