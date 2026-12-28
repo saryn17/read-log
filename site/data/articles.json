@@ -1,5 +1,217 @@
 [
   {
+    "id": "5c80e593",
+    "url": "https://azukiazusa.dev/blog/books-i-liked-in-2026",
+    "title": "2026 年に読んでよかった本",
+    "site": "azukiazusa.dev",
+    "author": "azukiazusa",
+    "published": "2026-12-20",
+    "read": "2026-12-28",
+    "category": "other",
+    "kind": "article",
+    "tags": [
+      "書評",
+      "設計",
+      "生成ai"
+    ],
+    "summary": "2026年に読んだ本22冊の紹介。AI 時代のソフトウェアエンジニアリングと設計、人間論の書籍から、庭園、哲学、小説、漫画まで。",
+    "points": [
+      "『実践ソフトウェアエンジニアリング』『システムの科学』『デザインのためのデザイン』など設計に関わる本を取り上げる",
+      "『ヒトとAI』『社会分業論』など、AI エージェントの委譲や人間の主体性を考える手がかりになった本を挙げる",
+      "『庭のかたちが生まれるとき』『物語化批判の哲学』など、専門外の分野の本も含む"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-28"
+  },
+  {
+    "id": "d6b31c65",
+    "url": "https://blog.cloudflare.com/oidc-workers-bindings",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "site": "blog.cloudflare.com",
+    "author": null,
+    "published": "2026-12-16",
+    "read": "2026-12-28",
+    "category": "security",
+    "kind": "article",
+    "tags": [
+      "cloudflare",
+      "認証",
+      "aws"
+    ],
+    "summary": "Cloudflare Workers に federated_credentials と oidc_tokens の2つのバインディングを追加（オープンベータ）。静的キーなしで AWS、Google Cloud、Anthropic、OpenAI に認証する。",
+    "points": [
+      "federated_credentials は scoped な fetch() を公開し、OIDC トークンと短期資格情報を Worker に見せない",
+      "oidc_tokens は getToken() で署名済み OIDC JWT を返し、独自プロバイダーや社内 API 向けに使う",
+      "サイドカーや認証局なしで、資格情報を注入する egress プロキシ相当の保証を Workers ランタイム内で得る"
+    ],
+    "lang": "en",
+    "archived": "2026-12-28"
+  },
+  {
+    "id": "f9756e69",
+    "url": "https://interviewcat.dev/blog/systemdesign-interview-image-upload-service",
+    "title": "システムデザイン面接の問題と解答例: 画像アップロードサービスの設計",
+    "site": "interviewcat.dev",
+    "author": null,
+    "published": "2026-12-19",
+    "read": "2026-12-28",
+    "category": "architecture",
+    "kind": "article",
+    "tags": [
+      "設計",
+      "パフォーマンス",
+      "能力形成"
+    ],
+    "summary": "システムデザイン面接の練習問題として、画像アップロードサービスの設計と解答例を紹介する。後半は不適切画像を10分以内に止める要件を追加する。",
+    "points": [
+      "ピーク毎秒100枚、3サイズ変換で毎秒300件、年約730TB と負荷を見積もってから設計する",
+      "署名付き URL でオブジェクトストレージへ直接アップロードし、配信は CDN 経由にする",
+      "画像の差し替えはバージョン管理で行い、ID を保ったまま公開中のバージョンを切り替える"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-28"
+  },
+  {
+    "id": "4674f3ce",
+    "url": "https://noya2ruler.github.io/cp-editorials/yukicoder-3885?chapter=derivation.html",
+    "title": "FPS への導分の代入",
+    "site": "noya2ruler.github.io",
+    "author": null,
+    "published": null,
+    "read": "2026-12-28",
+    "category": "other",
+    "kind": "article",
+    "tags": [
+      "研究"
+    ],
+    "summary": "形式的冪級数の合成冪を求める連載の応用2章。導分 D(h)=ηh' の座標変換で F(D)(b) を高速に計算し、yukicoder No.3886 の解説を兼ねる。",
+    "points": [
+      "座標変換 H で D(w∘H)=D_*(w)∘H が成り立つ条件は ηH'=η_*∘H",
+      "F(D)(b)=(F(D_*)(b∘H^{-1}))∘H により、標準形の η_* での計算に帰着する",
+      "合成冪の計算は f^<k> を O(n log² n + log k) で求めることを目標にしている"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-28"
+  },
+  {
+    "id": "0734c311",
+    "url": "https://claude.com/ja/resources/articles/how-the-claude-code-team-uses-artifacts",
+    "title": "How the Claude Code team uses Artifacts",
+    "site": "claude.com",
+    "author": "Kevin Martin",
+    "published": "2026-12-16",
+    "read": "2026-12-28",
+    "category": "ai",
+    "kind": "article",
+    "tags": [
+      "生成ai",
+      "コーディングエージェント",
+      "仕事術"
+    ],
+    "summary": "Claude Code チームが、使い捨ての ephemeral artifact と、更新し続ける living artifact をどう使い分けているかの紹介。",
+    "points": [
+      "「この artifact はどのくらい長く有効か」を先に問い、ephemeral と living に分ける",
+      "living artifact には担当者かルーチン（Claude が定期実行するタスク）を置いて更新を保つ",
+      "10月に作った Project Tracker は更新が続く一方、同日の会議ブリーフは会議後に開かれていない"
+    ],
+    "lang": "en",
+    "archived": "2026-12-28"
+  },
+  {
+    "id": "d4d57c45",
+    "url": "https://zenn.dev/ukitaka/articles/468d418a5dd8fa",
+    "title": "「6桁のワンタイムパスワードは同じ数字が並ぶことが多い」という直感は正しいか？",
+    "site": "zenn.dev",
+    "author": null,
+    "published": "2025-11-16",
+    "read": "2026-12-28",
+    "category": "security",
+    "kind": "article",
+    "tags": [
+      "認証",
+      "検証"
+    ],
+    "summary": "6桁の TOTP/HOTP で同じ数字が並んで見える理由を、確率計算と RFC 4226・6238 の生成アルゴリズムの両面から検証する。",
+    "points": [
+      "6桁中に同じ数字を含む確率は約85%、同じ数字が連続する確率は約41%で、アルゴリズムの偏りではなく一様乱数の性質",
+      "HMAC-SHA-1、Dynamic Truncation、10^6 の剰余で6桁を得る。剰余による偏りは約0.024%",
+      "HMAC-SHA-1 が擬似ランダム関数である根拠として Bellare 2006 の証明を挙げる"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-28"
+  },
+  {
+    "id": "dfcd350d",
+    "url": "https://speakerdeck.com/cyberagentdevelopers/2026-public",
+    "title": "AWS ハンズオン研修 2026",
+    "site": "speakerdeck.com",
+    "author": "CyberAgent",
+    "published": "2026-11-09",
+    "read": "2026-12-28",
+    "category": "cloud",
+    "kind": "slide",
+    "tags": [
+      "aws",
+      "入門",
+      "育成"
+    ],
+    "summary": "サイバーエージェントの AWS ハンズオン研修資料（282枚）。AWS CLI のセットアップから Terraform による AWS リソース構築までを扱う。",
+    "points": [
+      "目標は、チーム開発のインフラ構築をスムーズに行えること、IaC（Terraform）で AWS リソースを構築できること",
+      "セットアップは Homebrew、AWS CLI、Terraform の導入と IAM ユーザーのアクセスキー設定（ルートユーザーは使わない）",
+      "tfstate 用の S3 バケットを先に作成してから Terraform ハンズオンに進む"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-28"
+  },
+  {
+    "id": "e30230e2",
+    "url": "https://qiita.com/0ts_st/items/b363e7402b06f697fdfc",
+    "title": "クソなアーキテクチャ「クソーンアーキテクチャ」を作ってみた",
+    "site": "qiita.com",
+    "author": "0ts_st",
+    "published": "2026-12-24",
+    "read": "2026-12-28",
+    "category": "architecture",
+    "kind": "article",
+    "tags": [
+      "設計",
+      "アンチパターン",
+      "アドベントカレンダー"
+    ],
+    "summary": "クリーンアーキテクチャを復習しつつ、整理した依存や責任を再び絡める架空の設計手法「クソーンアーキテクチャ」を、Go の注文システムの例で紹介するジョーク記事。",
+    "points": [
+      "注文・在庫・決済・通知を4サービス4リポジトリに分け、画面表示用のステータス文字列を他サービスの処理条件にも使う",
+      "表示文言を「注文完了」から変えると在庫確定処理が実行されなくなる例を示す",
+      "独自原則「依存性再逆転の原則（DRP）」の標語は「注入時には抽象、利用時には具体」"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-28"
+  },
+  {
+    "id": "9da39bf5",
+    "url": "https://qiita.com/sanogemaru/items/40557c6db33dcec99cf1",
+    "title": "ソフトウェアは捨てやすく作ろう",
+    "site": "qiita.com",
+    "author": "sanogemaru",
+    "published": "2024-12-04",
+    "read": "2026-12-28",
+    "category": "architecture",
+    "kind": "article",
+    "tags": [
+      "設計",
+      "アドベントカレンダー"
+    ],
+    "summary": "カオナビの開発チームが、仮説検証の速さを保つために、不要な機能を10分以内に消せる構成として Package by Feature を採用した事例。",
+    "points": [
+      "チームの方針として「捨てる勇気を持つ」「10分以内に機能が消せるように作る」をインセプションデッキに掲げた",
+      "Package by Layer ではなく Package by Feature でディレクトリを切り、機能のディレクトリごと削除できるようにした",
+      "フィーチャーの中をさらに細かい単位で階層化し、高凝集・低結合を保つ"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-28"
+  },
+  {
     "id": "e3ab50a7",
     "url": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
     "title": "なぜ正本という表現は好ましくないか",
