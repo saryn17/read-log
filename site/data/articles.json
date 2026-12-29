@@ -1,5 +1,54 @@
 [
   {
+    "id": "73b19b9e",
+    "url": "https://sunilpai.dev/posts/the-senior-engineer-death-spiral",
+    "title": "the senior engineer death spiral",
+    "site": "sunilpai.dev",
+    "author": "Sunil Pai",
+    "published": "2026-09-19",
+    "read": "2026-12-29",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "キャリア",
+      "コミュニケーション",
+      "仕事術"
+    ],
+    "summary": "新しい役職や大きな案件で実力以上を示そうとして成果を見せなくなり、燃え尽きる悪循環を「senior engineer death spiral」と呼び、抜け出し方を述べる。",
+    "points": [
+      "数週間音沙汰がなく、スタンドアップで「順調」とだけ報告する状態が悪循環の入口",
+      "一段下りて、バグ修正や雑務でチームを支え、成果ベースから勢い（モメンタム）ベースに切り替える",
+      "毎日少しずつ進めて信頼を得ると、より大きな仕事を任される"
+    ],
+    "lang": "en",
+    "archived": "2026-12-29"
+  },
+  {
+    "id": "dd2f6e8d",
+    "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding",
+    "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
+    "site": "tubone-project24.xyz",
+    "author": "tubone",
+    "published": "2026-12-23",
+    "read": "2026-12-29",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "キャリア",
+      "コーディングエージェント",
+      "ai-slop",
+      "ハーネス"
+    ],
+    "summary": "育休明けに、誰も手でコードを書かない仕様駆動開発の現場へ戻ってやる気を失った経緯と、品質を担保する仕組み作りを軸に持ち直した話。",
+    "points": [
+      "復帰後は人間がコードを見ず、AIが出す大量の仕様書を読んで認識のズレを潰す仕事が中心になった",
+      "評価されたのはコミュニケーションなどの人間力で、ハーネス作りや自作ツールを作る理由が薄れた",
+      "早く作れたものを安心して使える仕組みを軸に据え、仕様とテストをつなぐ mspec を作った"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-29"
+  },
+  {
     "id": "5c80e593",
     "url": "https://azukiazusa.dev/blog/books-i-liked-in-2026",
     "title": "2026 年に読んでよかった本",
