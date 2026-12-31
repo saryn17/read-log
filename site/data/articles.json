@@ -1,5 +1,29 @@
 [
   {
+    "id": "78d2d736",
+    "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
+    "title": "「AIくささ」の指摘まとめ 2026年版",
+    "site": "qiita.com",
+    "author": "piijey",
+    "published": "2026-12-30",
+    "read": "2026-12-31",
+    "category": "ai",
+    "kind": "article",
+    "tags": [
+      "ai-slop",
+      "テクニカルライティング",
+      "生成ai"
+    ],
+    "summary": "「AIくさい」と指摘されている日本語の表現を、記事28件、X の投稿6件、推敲スキル8件から集め、記号、単語、文、文章の単位で分類したまとめ。",
+    "points": [
+      "「AIくさい」は、AIの癖、読みにくさ、書き手や主張の不在など、記事ごとに指すものが異なる",
+      "記号・書式では、ダッシュの多用、太字、過剰な箇条書き、「項目名: 説明」形式のラベルなどが挙がる",
+      "言語学の研究の紹介セクションと、対象の記事・スキルへのリンク集を含む"
+    ],
+    "lang": "ja",
+    "archived": "2026-12-31"
+  },
+  {
     "id": "73b19b9e",
     "url": "https://sunilpai.dev/posts/the-senior-engineer-death-spiral",
     "title": "the senior engineer death spiral",
