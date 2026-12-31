@@ -1,5 +1,29 @@
 [
   {
+    "id": "7c760524",
+    "url": "https://speakerdeck.com/colopl/database-fundamentals-mysql-edition",
+    "title": "DBについての基礎説明（MySQL編） - コロプラ 2026年度 新卒研修",
+    "site": "speakerdeck.com",
+    "author": "COLOPL Inc.",
+    "published": "2026-10-16",
+    "read": "2027-01-01",
+    "category": "database",
+    "kind": "slide",
+    "tags": [
+      "入門",
+      "育成",
+      "設計"
+    ],
+    "summary": "コロプラの2026年度新卒研修資料（91枚）。MySQL を題材に、RDB の基本、SQL、インデックス、トランザクションと排他制御、実行計画、スケーリングを扱う。",
+    "points": [
+      "研修の目的は、配属後の開発タスクに必要な最低限の DB 知識として、基本操作、RDB の構造と主要概念、テーブル設計を身につけること",
+      "OLTP と OLAP、行指向と列指向の違いを整理し、MySQL のデータ型を PHP の型と対応させて示す",
+      "第1から第3正規化を社員とオフィスの例で説明し、正規化のデメリットとして検索性能の悪化を挙げる"
+    ],
+    "lang": "ja",
+    "archived": "2027-01-01"
+  },
+  {
     "id": "78d2d736",
     "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
     "title": "「AIくささ」の指摘まとめ 2026年版",
