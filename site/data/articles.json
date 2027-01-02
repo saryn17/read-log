@@ -1,5 +1,29 @@
 [
   {
+    "id": "5893fac0",
+    "url": "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete",
+    "title": "2027年からエンジニアは不要になるって本当ですか？",
+    "site": "silasol.la",
+    "author": "Masaki Haga (silasolla)",
+    "published": "2027-01-01",
+    "read": "2027-01-02",
+    "category": "career",
+    "kind": "article",
+    "tags": [
+      "キャリア",
+      "生成ai",
+      "コーディングエージェント"
+    ],
+    "summary": "「2027年からエンジニアは不要になり、ビジネスサイドへ移るべき」という記事への反論。エンジニアの仕事はコーディングだけではないとして、知識量で AI と比べる論点を検討する。",
+    "points": [
+      "OAuth の質問に即答できるかでエンジニアと AI を比べるなら、財務会計の質問に即答できないビジネスサイドも同様に不要になるはずだと指摘する",
+      "顧客との認識合わせや仕様調査も、コーディングと並ぶエンジニアの仕事だと述べる",
+      "元記事の後半に Amazon のアフィリエイトリンクが19件並ぶことに触れ、不安を煽る話題への辟易を書く"
+    ],
+    "lang": "ja",
+    "archived": "2027-01-02"
+  },
+  {
     "id": "7c760524",
     "url": "https://speakerdeck.com/colopl/database-fundamentals-mysql-edition",
     "title": "DBについての基礎説明（MySQL編） - コロプラ 2026年度 新卒研修",
